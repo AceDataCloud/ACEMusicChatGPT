@@ -1,5 +1,7 @@
 # ACE Music tasks for ChatGPT
 
+> **Current ACE Music plugin for ChatGPT and Codex.** AceMusicMCP now distributes the OAuth-connected music and task tools. The historical v0.2.0 release preserves this Apps SDK task viewer, its widget and scoped launcher. [Current release](https://github.com/AceDataCloud/AceMusicMCP/releases/tag/openai-ace-music-2026.1207.0) · [Download plugin ZIP](https://github.com/AceDataCloud/AceMusicMCP/releases/download/openai-ace-music-2026.1207.0/ace-music-2026.1207.0.zip) · [Service plugin guide](https://github.com/AceDataCloud/AceMusicMCP/tree/main/openai)
+
 Build an independently installable ChatGPT Apps SDK package for checking your existing ACE Music tasks. It exposes one read-only tool, `acemusic_get_existing_task`, and a component that displays task state and completed track metadata. It preserves partial results and supports same-ID refresh.
 
 The [shared adapter](https://github.com/AceDataCloud/SunoChatGPT) is pinned as a submodule. The release archive contains only the ACE Music profile, its built widget and a launcher that fixes the service at startup. The required OAuth scope is `acemusic.tasks:read`.
